@@ -152,7 +152,8 @@ The NumChecker class is used to determine if a string consists of only numeric v
 StudentTest
 The student class is responsible for holding student data from the csv file. StudentTest was used to ensure values returned from student objects were accurate.
 
-Diagrams
+Diagrams:
+
 https://drive.google.com/drive/folders/1TgZkChfQfjd484nDwYZYWv4ThEBOUIMe?usp=sharing
 
 Demo video link:
