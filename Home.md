@@ -102,24 +102,8 @@ Iterator
 The Student data was read from the CSV File and the data was stored in student objects. These Student objects were stored in a Student object collection and accessed using the iterator.  Files were read from the folder and placed in a FileItem class for use. These files were stored in file collection and accessed using the iterator. 
 The Iterator design pattern supports variations for traversing collections by allowing traversal without exposing the underlying representation of the collections. This pattern reduces repetitive code and improves code readability. Additionally, code is more maintainable, and the system is more reusable and flexible since the interface to the collection is simplified. This design pattern also follows the Open/Closed Principle, allowing new collections and iterators to be implemented without any aspect breaking.
 
-Iterator Design Pattern Code Snippets
-Aggregate Interface
-
-
-Concrete Student Aggregate
-
-
-Concrete File Aggregate
-
-
-Iterator Interface
-
-
-Concrete Student Iterator
-
-
-Concrete File Iterator
-
+Iterator Design Pattern Code Snippets:
+(See Google Drive Folder Link Below)
 
 Template
 This solution is designed to locate and rename PDFs with 3 naming formats such as basic , medium and hard. These files are processed differently, as a result the template design pattern is used.
@@ -127,7 +111,7 @@ The abstract class (parent class) was named PDFFileTemplate and the concrete cla
 The Template design pattern reduces code duplication and supports code reuse since inheritance is applied. Additionally, the system is more flexible, allowing subclasses to vary/refine/redefine implementations in algorithms. Overall, the readability of code also improves.
 
 Template Design Pattern Code Snippet:
-Template Abstract Class
+(See Google Drive Folder Link Below)
 
 
 
@@ -142,7 +126,7 @@ Interface Segregation Principle: The use of the Iterator pattern is in accordanc
 
 
 Class Diagram:
-![](file:///C:/Users/zionh/Downloads/OOP%20Class%20Diagram.drawio%20(2).png)
+(See Google Drive Folder Link Below)
 
 - Implementation: 
 
@@ -165,7 +149,8 @@ The NumChecker class is used to determine if a string consists of only numeric v
 StudentTest
 The student class is responsible for holding student data from the csv file. StudentTest was used to ensure values returned from student objects were accurate.
 
-
+Diagrams
+https://drive.google.com/drive/folders/1TgZkChfQfjd484nDwYZYWv4ThEBOUIMe?usp=sharing
 
 Demo video link:
 
