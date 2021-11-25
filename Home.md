@@ -99,6 +99,7 @@ Design Patterns:
 The Design patterns employed in this solution are iterator and template.
 
 Iterator
+
 The Student data was read from the CSV File and the data was stored in student objects. These Student objects were stored in a Student object collection and accessed using the iterator.  Files were read from the folder and placed in a FileItem class for use. These files were stored in file collection and accessed using the iterator. 
 The Iterator design pattern supports variations for traversing collections by allowing traversal without exposing the underlying representation of the collections. This pattern reduces repetitive code and improves code readability. Additionally, code is more maintainable, and the system is more reusable and flexible since the interface to the collection is simplified. This design pattern also follows the Open/Closed Principle, allowing new collections and iterators to be implemented without any aspect breaking.
 
@@ -107,6 +108,7 @@ Iterator Design Pattern Code Snippets:
 (See Google Drive Folder Link Below)
 
 Template
+
 This solution is designed to locate and rename PDFs with 3 naming formats such as basic , medium and hard. These files are processed differently, as a result the template design pattern is used.
 The abstract class (parent class) was named PDFFileTemplate and the concrete classes (subclasses),PDFFileBasic, PDFFileMedium, and PDFFileHard implemented all the operations defined as abstract and inherited all other operations within the parent class. The abstract class defined operations necessary to process file names and rename said files according to a specific format. The operation details were implemented by the child classes, where each subclass handled a different file naming format to be processed, renamed and reformatted.
 The Template design pattern reduces code duplication and supports code reuse since inheritance is applied. Additionally, the system is more flexible, allowing subclasses to vary/refine/redefine implementations in algorithms. Overall, the readability of code also improves.
