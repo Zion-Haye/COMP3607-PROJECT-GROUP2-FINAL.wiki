@@ -11,6 +11,7 @@ Zion Haye 816020871
 
 
 Project Scope: 
+
 Students upload assignment files to the myElearning platform as PDF files. Lecturers download students’ assignment files from myElearning, and the platform renames the files according to the following convention (1): 
 randomMyElearningCode1-randomMyElearningCode2_Name1_Name2_studentOriginalFilename_randomMyElearningCode3_randomMyElearningCode4.pdf . 
 Lecturers can only upload assignment feedback files to myElearning if the PDF file is renamed to conform to the following convention (2): 
@@ -24,6 +25,7 @@ Each file would be matched to the relative student using the students’ names/I
 This solution would be considered a success if it outputs a collection of renamed feedback files (PDFs) conforming to the file naming convention that would be accepted by myElearning for upload, and outputs an additional list of missing submission files. The collection of renamed files should be placed in a new folder. The list of missing submission files according to the csv student list would be compiled in a new file and placed in a separate folder. Some of our assumptions are that students can only submit one file per assignment, the csv file only contains students currently in the course, only one feedback file is made for one student and that there are no students with only one name.
 
 Purpose:
+
 Individually/manually renaming every feedback file to conform to this convention is a time consuming and error-prone process, which can result in untimely feedback from lecturers. In addition, this inefficient process may resultantly deter lecturers from providing feedback files for students’ assignments, which hinders a crucial part of the learning process. It is important to improve the efficiency of uploading feedback files to myElearning in order to enhance students’ and lecturers’ e-learning experience at UWI. 
 
 
@@ -31,6 +33,7 @@ Individually/manually renaming every feedback file to conform to this convention
 - Analysis: 
 
 Major Use Cases: 
+
 A teacher places a CSV file and a set of PDF assignment files to be renamed which are placed in a “filesToRename” folder that is located within a folder named “lib”.
 The CSV contains data for 50 students and there are 40 PDFs to rename. 40 of these PDFs filenames are valid.
 The teacher runs the program and the system outputs a collection of 40 renamed feedback files (PDFs) conforming to the file naming convention that would be accepted by myElearning for upload, along with an additional list of 10 students with missing submission files.
@@ -67,6 +70,7 @@ The system should output an additional list of missing submission files.
 The system should place the renamed PDF files and missing assignments list into a new folder.
 
 Target students: 
+
 Students who included all their student information, both name and ID, in the filename of their assignment file.
 Students who included either their name or ID in the filename of their assignment file.
 Students with the varying name formats listed below: 
@@ -120,6 +124,7 @@ Template Design Pattern Code Snippets:
 
 
 Conformance to SOLID Principles:
+
 Single-Responsibility Principle: classes each have their respective singular responsibility, with all classes being cohesive in their behavior. Additionally, the implementation of the Iterator design pattern also applies this principle into the structure of the code.
 
 Open-Closed Principle: The implementation of the Template and Iterator design patterns models software entities that are open for extension but closed for modification since you can add new types of collections/iterators without breaking the code. 
