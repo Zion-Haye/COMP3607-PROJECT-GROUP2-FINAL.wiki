@@ -69,7 +69,9 @@ The system should place the renamed PDF files and missing assignments list into 
 Target students: 
 Students who included all their student information, both name and ID, in the filename of their assignment file.
 Students who included either their name or ID in the filename of their assignment file.
-Students with the varying name formats listed below: FN- first name LN-last name
+Students with the varying name formats listed below: 
+
+FN- first name LN-last name
 
 FN LN
 
@@ -140,7 +142,7 @@ Interface Segregation Principle: The use of the Iterator pattern is in accordanc
 
 
 Class Diagram:
-
+![](file:///C:/Users/zionh/Downloads/OOP%20Class%20Diagram.drawio%20(2).png)
 
 - Implementation: 
 
@@ -167,3 +169,4 @@ The student class is responsible for holding student data from the csv file. Stu
 
 Demo video link:
 
+https://drive.google.com/folderview?id=1HKo8VGu14hCtdFOJ_ZHXXU7fczPgzCYD
