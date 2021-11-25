@@ -2,14 +2,11 @@
 
 Team Members:
 
-Student Name
-Student ID
-Makaela Wallace
-816018659
-Ryan Harris 
-816021062
-Zion Haye
-816020871
+Makaela Wallace 816018659
+
+Ryan Harris 816021062
+
+Zion Haye 816020871
 
 
 
@@ -58,6 +55,7 @@ The teacher finds the renamed PDF files and missing assignments list in a new fo
 
 
 Major System Requirements:
+
 The system should accept a set of PDF assignment files to be renamed which are placed in a “filesToRename” folder that is located within a folder named “lib”.
 The system should accept a CSV file containing student information such as name and ID number, which is placed in a “filesToRename” folder that is located within a folder named “lib”.
 The system should determine whether each PDF requires no name extraction (or possibly renaming) in a medium scenario, requires extraction of name/ID from consistent file name format in a basic scenario, or requires extraction of name/ID from random file name format in a hard scenario.
@@ -72,14 +70,23 @@ Target students:
 Students who included all their student information, both name and ID, in the filename of their assignment file.
 Students who included either their name or ID in the filename of their assignment file.
 Students with the varying name formats listed below: FN- first name LN-last name
+
 FN LN
+
 FN LN1 LN2
+
 FN LN1-LN2
+
 FN1 FN2 LN
+
 FN1 FN2 LN1 LN2
+
 FN1 FN2 LN1-LN2
+
 FN1 FN2 FN3 LN
+
 FN LN1 LN2 LN3
+
 Students who did not submit an assignment file.
 
 - Design:
