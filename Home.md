@@ -103,6 +103,7 @@ The Student data was read from the CSV File and the data was stored in student o
 The Iterator design pattern supports variations for traversing collections by allowing traversal without exposing the underlying representation of the collections. This pattern reduces repetitive code and improves code readability. Additionally, code is more maintainable, and the system is more reusable and flexible since the interface to the collection is simplified. This design pattern also follows the Open/Closed Principle, allowing new collections and iterators to be implemented without any aspect breaking.
 
 Iterator Design Pattern Code Snippets:
+
 (See Google Drive Folder Link Below)
 
 Template
@@ -111,6 +112,7 @@ The abstract class (parent class) was named PDFFileTemplate and the concrete cla
 The Template design pattern reduces code duplication and supports code reuse since inheritance is applied. Additionally, the system is more flexible, allowing subclasses to vary/refine/redefine implementations in algorithms. Overall, the readability of code also improves.
 
 Template Design Pattern Code Snippet:
+
 (See Google Drive Folder Link Below)
 
 
@@ -126,6 +128,7 @@ Interface Segregation Principle: The use of the Iterator pattern is in accordanc
 
 
 Class Diagram:
+
 (See Google Drive Folder Link Below)
 
 - Implementation: 
