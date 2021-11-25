@@ -111,7 +111,7 @@ This solution is designed to locate and rename PDFs with 3 naming formats such a
 The abstract class (parent class) was named PDFFileTemplate and the concrete classes (subclasses),PDFFileBasic, PDFFileMedium, and PDFFileHard implemented all the operations defined as abstract and inherited all other operations within the parent class. The abstract class defined operations necessary to process file names and rename said files according to a specific format. The operation details were implemented by the child classes, where each subclass handled a different file naming format to be processed, renamed and reformatted.
 The Template design pattern reduces code duplication and supports code reuse since inheritance is applied. Additionally, the system is more flexible, allowing subclasses to vary/refine/redefine implementations in algorithms. Overall, the readability of code also improves.
 
-Template Design Pattern Code Snippet:
+Template Design Pattern Code Snippets:
 
 (See Google Drive Folder Link Below)
 
